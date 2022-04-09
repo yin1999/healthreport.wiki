@@ -60,7 +60,6 @@ chmod +x ./_script/run.sh
 - 安装服务
 
 	```bash
-	# 
 	sudo ./_script/service.sh install <username> <password> [punchTime]
 
 	# 若已创建 account.json，可直接使用以下命令安装服务
