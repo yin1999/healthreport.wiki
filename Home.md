@@ -1,3 +1,3 @@
 Welcome to the healthreport wiki!
 
-- [Linux](./wiki/Linux-教程)
+- [Linux](./Linux-教程)
